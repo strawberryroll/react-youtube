@@ -1,0 +1,862 @@
+{
+    "kind": "youtube#searchListResponse",
+    "etag": "e-JyV0tpW04u68cokAr5Y8cxoX8",
+    "nextPageToken": "CBkQAA",
+    "regionCode": "KR",
+    "pageInfo": {
+        "totalResults": 1000000,
+        "resultsPerPage": 25
+    },
+    "items": [
+        {
+            "kind": "youtube#searchResult",
+            "etag": "MR9IBTb6lehPu6SKh9TEiOw9OIA",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "CFArDEL2_RQ"
+            },
+            "snippet": {
+                "publishedAt": "2025-04-25T12:00:31Z",
+                "channelId": "UCQtMSKIwjA_RQsBQ1gDXAFA",
+                "title": "How to Cook Rice in a Coconut #bushcraft #cooking #camping",
+                "description": "How to Cook Rice in a Coconut Welcome to \"Mao Bushcraft\" - where creativity and survival skills merge in an exciting YouTube ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/CFArDEL2_RQ/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/CFArDEL2_RQ/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/CFArDEL2_RQ/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Mao Bushcraft",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-04-25T12:00:31Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "1H5I3StxWwBmxPsiSbRj6Nj1_tM",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "p2Hlg75cCBc"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-21T21:00:51Z",
+                "channelId": "UC1rIOwTqDuWkFj87HZYRFOg",
+                "title": "Aubrey Plaza and Margaret Qualley: The Pizza Interview | NYT Cooking",
+                "description": "It's time for another installment of the Pizza Interview, a new series from The New York Times Cooking where the Q&A has a catch: ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/p2Hlg75cCBc/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/p2Hlg75cCBc/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/p2Hlg75cCBc/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "NYT Cooking",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-21T21:00:51Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "RTzBqTrUnwyW7Sa7xJEdXH4fn6s",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "tCNiIbnJ9BI"
+            },
+            "snippet": {
+                "publishedAt": "2025-02-01T12:49:28Z",
+                "channelId": "UCyqaWBh7wGv7IUS5UeLz67A",
+                "title": "Fishing🔥 #fishing #cooking #survival #carpfishing #food",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/tCNiIbnJ9BI/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/tCNiIbnJ9BI/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/tCNiIbnJ9BI/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "VKADRE_KZ ",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-02-01T12:49:28Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "jVPaLpcukJdTj_JrlhXJ8g1irNg",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "kLiQpFQRrg0"
+            },
+            "snippet": {
+                "publishedAt": "2024-09-13T12:44:03Z",
+                "channelId": "UCpKZxzSQseZEBixRPk2KtwQ",
+                "title": "Big Size Pork 🔥 COOK YUMMY | Village style",
+                "description": "Big Size Pork COOK YUMMY | Village style Music credit by YouTube audio library.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/kLiQpFQRrg0/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/kLiQpFQRrg0/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/kLiQpFQRrg0/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "FULL Testy Kitchen",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-09-13T12:44:03Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "L6vBRJb6fxX0CQET13L4tiq_YuU",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "Mk87CPlWzzY"
+            },
+            "snippet": {
+                "publishedAt": "2025-07-09T19:06:26Z",
+                "channelId": "UC_pT_Iz6XjuM-eMTlXghdfw",
+                "title": "Cooking the World&#39;s DEADLIEST Animals",
+                "description": "Check out MaxJerky here! https://www.maxjerky.com/pages/all-products ————— SUBSCRIBE and RING THE BELL to get ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/Mk87CPlWzzY/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/Mk87CPlWzzY/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/Mk87CPlWzzY/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Max the Meat Guy",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-07-09T19:06:26Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "jZvNMAFIYC-TJX1wLQj4xzXCxSw",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "sc3-2mA7yn0"
+            },
+            "snippet": {
+                "publishedAt": "2022-05-19T16:00:26Z",
+                "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+                "title": "Cooking Lobster In ONLY Butter",
+                "description": "shorts #lobster #butter.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/sc3-2mA7yn0/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/sc3-2mA7yn0/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/sc3-2mA7yn0/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Nick DiGiovanni",
+                "liveBroadcastContent": "none",
+                "publishTime": "2022-05-19T16:00:26Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "Gswnh-3LNLIHYKDl-yOE3KKMfg8",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "6Db60rwdOuY"
+            },
+            "snippet": {
+                "publishedAt": "2024-10-16T19:01:07Z",
+                "channelId": "UCMyOj6fhvKFMjxUCp3b_3gA",
+                "title": "How To Cook Blue Lobster",
+                "description": "lobster #joke #shorts.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/6Db60rwdOuY/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/6Db60rwdOuY/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/6Db60rwdOuY/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Nick DiGiovanni",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-10-16T19:01:07Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "Qw3K7fh-T7o9oFHD23wfvDkRrN8",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "u4_OIImv_Q8"
+            },
+            "snippet": {
+                "publishedAt": "2025-01-17T08:00:49Z",
+                "channelId": "UC2YEFur8hvU8XDkw74yVOxA",
+                "title": "Flying noodle 🍜 from @wokgod",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/u4_OIImv_Q8/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/u4_OIImv_Q8/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/u4_OIImv_Q8/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Guma Cook",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-01-17T08:00:49Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "cpmtbc6wsrRMWcG2E5fSFN4afTk",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "KfkrYaSZv9w"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-05T12:23:46Z",
+                "channelId": "UCUONIFHXBE76RKFUtuzBebA",
+                "title": "How to crispy cake recipe #shorts #shortvideo #cooking #food #recipe",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/KfkrYaSZv9w/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/KfkrYaSZv9w/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/KfkrYaSZv9w/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "The Everyday Recipe",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-05T12:23:46Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "Hspz0XV57i_8dZ2Q8adSYhh5kKM",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "VrydNMFT8f4"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-18T01:30:20Z",
+                "channelId": "UCI78AdiI6f7VKhqW1i4B3Rw",
+                "title": "would you eat this? #asmr #cooking",
+                "description": "Best of Zach Choi Foods | MUKBANG | COOKING | ASMR Check out my TikTok: http://www.tiktok.com/@thezachchoi Check out ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/VrydNMFT8f4/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/VrydNMFT8f4/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/VrydNMFT8f4/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Zach Choi",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-18T01:30:20Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "TPJLQCwXddn0U8KNBiUl1Efluiw",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "BKjPYqFC05g"
+            },
+            "snippet": {
+                "publishedAt": "2024-06-26T18:59:09Z",
+                "channelId": "UCMpVQVKYRb_xXnevxQjYepQ",
+                "title": "Expensive Chicken Sandwich #cooking #food #foodasmr #recipe",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/BKjPYqFC05g/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/BKjPYqFC05g/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/BKjPYqFC05g/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Louis Gantus",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-06-26T18:59:09Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "jqotKYZ58moVWMYOLtb91g8KjYs",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "wWdAEvsP8G4"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-01T17:10:51Z",
+                "channelId": "UCMpVQVKYRb_xXnevxQjYepQ",
+                "title": "The boy dinner #cooking #recipe #foodasmr #food",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/wWdAEvsP8G4/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/wWdAEvsP8G4/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/wWdAEvsP8G4/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Louis Gantus",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-01T17:10:51Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "eOCtWVMHxtByC9ix4xAULoZLv6w",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "glCgEC2HwCw"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-05T19:44:36Z",
+                "channelId": "UCZnEb05GaAdBbMv4XjBZbaw",
+                "title": "Steak Frites :) 🇫🇷",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/glCgEC2HwCw/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/glCgEC2HwCw/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/glCgEC2HwCw/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Cooking with Kian",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-05T19:44:36Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "Y3GJWNdiNdm3Fp4JWFW-OBK2ygw",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "Hk7tzYMyqFg"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-11T14:02:57Z",
+                "channelId": "UCk3JZr7eS3pg5AGEvBdEvFg",
+                "title": "MUTTON NALLI PEPPER FRY | Mutton Bone Marrow Recipe Cooking in Village | Hot Spicy Mutton Recipe",
+                "description": "Today in the misty hills of Munnar, we cooked a flavorful Mutton Nalli Pepper Fry using hand-ground traditional masala and ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/Hk7tzYMyqFg/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/Hk7tzYMyqFg/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/Hk7tzYMyqFg/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Village Cooking Channel",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-11T14:02:57Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "3Mkd5yJ5puPBQthZxR53Mf6uI4g",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "h2fZGvZ7KhY"
+            },
+            "snippet": {
+                "publishedAt": "2024-04-20T15:40:13Z",
+                "channelId": "UCJFGFsECyWh0iHRVW2QQSkA",
+                "title": "Chef Blue&#39;s Blocky Ramen Bowl Blockbuster!😋 #shorts #alanbecker #minecraft #ramen",
+                "description": "Don't forget to subscribe to my channel!",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/h2fZGvZ7KhY/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/h2fZGvZ7KhY/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/h2fZGvZ7KhY/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "cookingWITHfred",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-04-20T15:40:13Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "AHZaif4K6Mx2cKAWdnmsLogZ-OM",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "29a7_Y0WIOo"
+            },
+            "snippet": {
+                "publishedAt": "2025-04-20T18:57:02Z",
+                "channelId": "UCMpVQVKYRb_xXnevxQjYepQ",
+                "title": "Trying to feed a picky eater #cooking #recipe #foodasmr #food",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/29a7_Y0WIOo/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/29a7_Y0WIOo/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/29a7_Y0WIOo/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Louis Gantus",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-04-20T18:57:02Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "y3SloSz-CEWFd9uPkpWYGyXWEo8",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "oLJJQapdp1M"
+            },
+            "snippet": {
+                "publishedAt": "2024-08-15T18:58:00Z",
+                "channelId": "UCMpVQVKYRb_xXnevxQjYepQ",
+                "title": "I’m not sorry Gordon Ramsay #cooking #food #foodasmr #recipe",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/oLJJQapdp1M/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/oLJJQapdp1M/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/oLJJQapdp1M/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Louis Gantus",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-08-15T18:58:00Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "jQd-1uW7eansCROdAp9hXsG0lQs",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "E_gckbY2HjE"
+            },
+            "snippet": {
+                "publishedAt": "2025-07-23T16:34:48Z",
+                "channelId": "UC_pT_Iz6XjuM-eMTlXghdfw",
+                "title": "Cooking Every EXOTIC Salmon",
+                "description": "Check out MaxJerky here! https://www.maxjerky.com/pages/all-products ————— SUBSCRIBE and RING THE BELL to get ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/E_gckbY2HjE/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/E_gckbY2HjE/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/E_gckbY2HjE/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Max the Meat Guy",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-07-23T16:34:48Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "fz3rIPjo9J_ALaPV3JYNHQquQ0w",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "0uVKZ_8P63w"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-20T11:13:00Z",
+                "channelId": "UCKZTeZmkmdhEldL1oBMu6LA",
+                "title": "Me vs Grandma Cooking Challenge | Amazing Kitchen Recipes by Multi DO Challenge",
+                "description": "Who will surprise you and cook the most delicious dish? Check it out in our new culinary challenge! Be sure to share it with your ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/0uVKZ_8P63w/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/0uVKZ_8P63w/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/0uVKZ_8P63w/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Multi DO Challenge",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-20T11:13:00Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "wWJvpgzUWLWXsIaE91O0IYGKLs0",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "dv7BDkQmvhA"
+            },
+            "snippet": {
+                "publishedAt": "2024-04-01T15:25:24Z",
+                "channelId": "UCQVwn0HNVFhg52-8ln0WJSw",
+                "title": "How to Cook with Ice 🧊",
+                "description": "Leave a like, subscribe & hit the notification button! Business Inquiries: jetbentlee@gmail.com.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/dv7BDkQmvhA/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/dv7BDkQmvhA/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/dv7BDkQmvhA/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Iron Chef Dad",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-04-01T15:25:24Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "8f5EmxlolKeYX8U-WpycCE_DmqQ",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "NWUKMhMeKrc"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-12T14:00:39Z",
+                "channelId": "UC0NkSnlCOhoODbykzZwpiDw",
+                "title": "What’s next?",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/NWUKMhMeKrc/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/NWUKMhMeKrc/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/NWUKMhMeKrc/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "albert_cancook",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-12T14:00:39Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "ydNQLsqWHhXNTPQUf5xaGfKelbo",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "Wo0smJajSuM"
+            },
+            "snippet": {
+                "publishedAt": "2024-04-14T18:43:53Z",
+                "channelId": "UCWq3Kp5CSMhzRHUbHJsDDZQ",
+                "title": "Full English Breakfast 🥓🍳🇬🇧 #Shorts",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/Wo0smJajSuM/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/Wo0smJajSuM/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/Wo0smJajSuM/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Notorious Foodie",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-04-14T18:43:53Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "OeAtQJhhPoaldfRQec-rI5E8Os0",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "WRRStDldxow"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-17T14:43:51Z",
+                "channelId": "UCogoqwISeiIx0u4_7DqddPQ",
+                "title": "The Most Addictive Sauce In The World #shorts #cooking #recipe",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/WRRStDldxow/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/WRRStDldxow/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/WRRStDldxow/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Meatlicious",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-17T14:43:51Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "8ujlUj7iZRc81VGc0ynJ2AbxCEg",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "MPqR0Q4i1D0"
+            },
+            "snippet": {
+                "publishedAt": "2024-09-25T15:40:41Z",
+                "channelId": "UCJFGFsECyWh0iHRVW2QQSkA",
+                "title": "Tajio&#39;s Ultimate Grand Line Curry Cook-off!🍛 #shorts #onepiece #curry #sanji",
+                "description": "Don't forget to subscribe to my channel!",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/MPqR0Q4i1D0/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/MPqR0Q4i1D0/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/MPqR0Q4i1D0/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "cookingWITHfred",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-09-25T15:40:41Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "kxSAS3BKJxDtSDlPkN6xHivcGlM",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "JBJBLztz_CM"
+            },
+            "snippet": {
+                "publishedAt": "2024-12-14T14:38:03Z",
+                "channelId": "UCOrCugMRzX49mVUjM2jEu9w",
+                "title": "Eat the Balls dammit! @GugaFoods @patrickzeinali #cooking #chef #funny #cooking #viralvideo #yum",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/JBJBLztz_CM/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/JBJBLztz_CM/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/JBJBLztz_CM/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    }
+                },
+                "channelTitle": "Chef Rush",
+                "liveBroadcastContent": "none",
+                "publishTime": "2024-12-14T14:38:03Z"
+            }
+        }
+    ]
+}
