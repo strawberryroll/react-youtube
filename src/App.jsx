@@ -1,28 +1,33 @@
 import "./App.css";
-import { Outlet } from "react-router-dom";
+import { Link, Outlet, useNavigate } from "react-router-dom";
 import image from "../src/assets/react.svg";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 function App() {
     const [text, setText] = useState("");
+    const navigate = useNavigate();
     const API_KEY = "AIzaSyAZ6P2dYpd7RYTP-6x7zaI71BMjnHKmI1s";
     const handleSubmit = (e) => {
         e.preventDefault();
-        fetch("data/ListByKeyword.json")
-            .then((response) => response.json)
-            .then((data) => console.log(data));
+        navigate(`/videos/${text}`);
+        setText("");
+        // fetch("data/ListByKeyword.json")
+        //     .then((response) => response.json)
+        //     .then((data) => console.log(data));
     };
-    useEffect(() => {
-        fetch("data/ListByLocation.json")
-            .then((response) => response.json())
-            .then((data) => console.log(data));
-    }, []);
+    // useEffect(() => {
+    //     fetch("data/ListByLocation.json")
+    //         .then((response) => response.json())
+    //         .then((data) => console.log(data));
+    // }, []);
 
     return (
         <>
             <div className="flex">
                 <div className="flex px-20">
-                    <img src={image} alt="logo" />
+                    <Link to="/">
+                        <img src={image} alt="logo" />
+                    </Link>
                     <span>Youtube</span>
                 </div>
                 <form onSubmit={handleSubmit}>
