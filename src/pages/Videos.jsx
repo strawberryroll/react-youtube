@@ -1,6 +1,8 @@
 import React from "react";
 import { useParams } from "react-router-dom";
 import { useQuery } from "@tanstack/react-query";
+import VideoCard from "../components/VideoCard";
+import axios from "axios";
 
 export default function Videos() {
     const { keyword } = useParams();
@@ -13,14 +15,15 @@ export default function Videos() {
         queryKey: ["videos", keyword],
         queryFn: async () => {
             console.log("fetching...");
-            return fetch(`/videos/${keyword ? "search" : "popular"}.json`)
-                .then((res) => res.json())
-                .then((data) => data.items);
+            return axios
+                .get(`/videos/${keyword ? "search" : "popular"}.json`)
+                .then((res) => {
+                    console.log(`res: ${res}`);
+                    return res.data.items;
+                });
         },
         staleTime: 1000 * 60,
     });
-
-    console.log(videos);
 
     return (
         <>
@@ -29,8 +32,8 @@ export default function Videos() {
             {error && <p>Something is wrong... {error}</p>}
             {videos && (
                 <ul>
-                    {videos.map((item) => (
-                        <li key={item.id.videoId}>{item.snippet.title}</li>
+                    {videos.map((video) => (
+                        <VideoCard key={video.id} video={video} />
                     ))}
                 </ul>
             )}
