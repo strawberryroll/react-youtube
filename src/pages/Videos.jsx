@@ -1,22 +1,39 @@
 import React from "react";
 import { useParams } from "react-router-dom";
-import useItems from "../hooks/use-items";
+import { useQuery } from "@tanstack/react-query";
 
 export default function Videos() {
     const { keyword } = useParams();
-    const [loading, error, items] = useItems({ keyword });
+    // const [loading, error, items] = useItems({ keyword });
+    const {
+        isLoading,
+        error,
+        data: videos,
+    } = useQuery({
+        queryKey: ["videos", keyword],
+        queryFn: async () => {
+            console.log("fetching...");
+            return fetch(`/videos/${keyword ? "search" : "popular"}.json`)
+                .then((res) => res.json())
+                .then((data) => data.items);
+        },
+        staleTime: 1000 * 60,
+    });
 
-    if (loading) return <p>Loading...</p>;
-    if (error) return <p>{error}</p>;
-    console.log(items);
+    console.log(videos);
 
     return (
         <>
             <div>Videos {keyword ? `🔍 ${keyword}` : "🔥"}</div>
-
-            {items.map((item) => (
-                <p>{item.snippet.title}</p>
-            ))}
+            {isLoading && <p>Loading...</p>}
+            {error && <p>Something is wrong... {error}</p>}
+            {videos && (
+                <ul>
+                    {videos.map((item) => (
+                        <li key={item.id.videoId}>{item.snippet.title}</li>
+                    ))}
+                </ul>
+            )}
         </>
     );
 }
