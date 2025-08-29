@@ -1,16 +1,13 @@
 import React, { useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { FaYoutube, FaSearch } from "react-icons/fa";
-import { useQueryClient } from "@tanstack/react-query";
 
 export default function SearchHeader() {
     const { keyword } = useParams();
     const navigate = useNavigate();
     const [text, setText] = useState("");
-    const client = useQueryClient();
     const handleSubmit = (e) => {
         e.preventDefault();
-        client.invalidateQueries(["videos"]);
         navigate(`/videos/${text}`);
     };
 

@@ -4,19 +4,18 @@ import { useQuery } from "@tanstack/react-query";
 import VideoCard from "../components/VideoCard";
 import FakeYoutube from "../api/fakeYoutube";
 import Youtube from "../api/youtube";
+import { useYoutubeApi } from "../context/YoutubeApiContext";
 
 export default function Videos() {
     const { keyword } = useParams();
+    const { youtube } = useYoutubeApi();
     const {
         isLoading,
         error,
         data: videos,
     } = useQuery({
         queryKey: ["videos", keyword],
-        queryFn: () => {
-            const youtube = new FakeYoutube();
-            return youtube.search(keyword);
-        },
+        queryFn: () => youtube.search(keyword),
         staleTime: 1000 * 60,
     });
 
@@ -24,7 +23,7 @@ export default function Videos() {
         <>
             <div>Videos {keyword ? `🔍 ${keyword}` : "🔥"}</div>
             {isLoading && <p>Loading...</p>}
-            {error && <p>Something is wrong... {error}</p>}
+            {error && <p>Something is wrong... {error.message}</p>}
             {videos && (
                 <ul>
                     {videos.map((video) => (
