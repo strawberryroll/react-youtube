@@ -10,10 +10,12 @@ export default class Youtube {
     async #searchByKeyword(keyword) {
         return this.apiClient
             .search({
-                part: "snippet",
-                maxResults: "25",
-                type: "video",
-                q: keyword,
+                params: {
+                    part: "snippet",
+                    maxResults: "25",
+                    type: "video",
+                    q: keyword,
+                },
             })
             .then((res) => res.data.items)
             .then((items) =>
@@ -24,9 +26,11 @@ export default class Youtube {
     async #mostPopular() {
         return this.apiClient
             .videos({
-                part: "snippet",
-                chart: "mostPopular",
-                maxResults: "25",
+                params: {
+                    part: "snippet",
+                    chart: "mostPopular",
+                    maxResults: "25",
+                },
             })
             .then((res) => res.data.items);
     }
