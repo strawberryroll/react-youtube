@@ -1,1180 +1,1151 @@
 {
-    "kind": "youtube#activityListResponse",
-    "etag": "5BDFgq-TWiJ8VWLMsKQijKQ6HV8",
-    "items": [
-        {
-            "kind": "youtube#activity",
-            "etag": "kNE6LA_Oc_RfZUkLD2hU6YjVxrs",
-            "id": "MTUxNzU2NTQ0NTk4MTc1NjU0NDU5ODAwMDk1OQ",
-            "snippet": {
-                "publishedAt": "2025-08-30T09:03:18+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "너무 청량해서 한 입 먹자마자 얼어붙게 돼요!",
-                "description": "#칠성사이다제로 #얼음땡샷 #젤로맛있는제로 #젤맛젤",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/j0wPwARC1jM/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/j0wPwARC1jM/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/j0wPwARC1jM/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/j0wPwARC1jM/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/j0wPwARC1jM/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "j0wPwARC1jM"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "6eqPRTXiaEgSB4VCMtooqq2TpJg",
-            "id": "MTE3NTY0MzExNzYxNzU2NDMxMTc2MDAwOTA0",
-            "snippet": {
-                "publishedAt": "2025-08-29T01:32:56+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "🦴과체중 디스크 환자와 저체중 멸치였던 우리의 대변신!!💪",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/ZiLC-POrRjY ]\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\nprovided by 브금대통령\n🎵Track : Tom's Plan - https://youtu.be/OU1BAKThMl4\n🎵Track : 햄스터의 모험 - https://youtu.be/xfFzi-ryDVQ\n🎵Track : Prank Music - https://youtu.be/yNVXBka9BNI\n🎵Track : 쳇바퀴 인생 - https://youtu.be/jpo3kYQpTZs​\n🎵Track : 비틀비틀 - https://youtu.be/kkTYGStJ968\n🎵Track : 도둑의 계획 - https://youtu.be/CKuI-6-Izhc \n\n#예랑가랑 #인바디 #다이어트",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "YA5i9Vp9n6A"
-                    },
-                    "playlistId": "PLC2BJSzGp61m41_6c4GRHpK6EQ6j9Ge9k"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "_NxhQN7jHOetSVGkF1mEHViqI9Y",
-            "id": "MTUxNzU2NDMxMTc2MTc1NjQzMTE3NjAwMDUwOA",
-            "snippet": {
-                "publishedAt": "2025-08-29T01:32:56+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "🦴과체중 디스크 환자와 저체중 멸치였던 우리의 대변신!!💪",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/ZiLC-POrRjY ]\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\nprovided by 브금대통령\n🎵Track : Tom's Plan - https://youtu.be/OU1BAKThMl4\n🎵Track : 햄스터의 모험 - https://youtu.be/xfFzi-ryDVQ\n🎵Track : Prank Music - https://youtu.be/yNVXBka9BNI\n🎵Track : 쳇바퀴 인생 - https://youtu.be/jpo3kYQpTZs​\n🎵Track : 비틀비틀 - https://youtu.be/kkTYGStJ968\n🎵Track : 도둑의 계획 - https://youtu.be/CKuI-6-Izhc \n\n#예랑가랑 #인바디 #다이어트",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/YA5i9Vp9n6A/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "YA5i9Vp9n6A"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "d37IQ42uX37kqQmSij23LdCgyks",
-            "id": "MTUxNzU2MTI2OTA2MTc1NjEyNjkwNjAwMDQ4MA",
-            "snippet": {
-                "publishedAt": "2025-08-25T13:01:46+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "난 슬플때 자동차 수리점에서 춤을 춰",
-                "description": "",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/ysRAaKsOEb0/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/ysRAaKsOEb0/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/ysRAaKsOEb0/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/ysRAaKsOEb0/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/ysRAaKsOEb0/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "ysRAaKsOEb0"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "AbE8vLp40kwCFfa8aLunSkvqc28",
-            "id": "MTE3NTYxMjM3OTkxNzU2MTIzNzk5MDAwNDc4",
-            "snippet": {
-                "publishedAt": "2025-08-25T12:09:59+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "[예랑가랑] 헬스 n년차...인바디 비교 + 치이카와 퍼즐 + 공포게임 카에리미치 + 분위기 전환 춤추기 게임",
-                "description": "[250817] 예랑가랑 라이브 풀버전입니다.\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n#예랑가랑",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/ZiLC-POrRjY/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/ZiLC-POrRjY/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/ZiLC-POrRjY/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/ZiLC-POrRjY/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/ZiLC-POrRjY/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "ZiLC-POrRjY"
-                    },
-                    "playlistId": "PLC2BJSzGp61nihxm7MfGjX6WmfCPmCTvE"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "qZAC2JnIaMe0p6jgcK_lXSY6S5w",
-            "id": "MTUxNzU2MDEzMzY2MTc1NjAxMzM2NjAwMDY5OA",
-            "snippet": {
-                "publishedAt": "2025-08-24T05:29:26+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "풀할부 때려서 새 것 같은 중고차를 샀습니다!!!",
-                "description": "7월에 촬영한 영상입니다.\n가인: 솔직히 말하면 시야도 좀 낮고 승차감이 막 좋진 않지만, 이전 덜렁구보다는 확실히 낫습니다.\n근데!!!!!!!!!!!\n도로에서 좀 편안히 운전하는건 덜렁구가 압승!! 경차무시 적되네 ㅡㅡ;\n예린: 뻘렁구 귀엽다\n\n🎵Music provided by 브금대통령\n🎵Track : 수사 반장 - https://youtu.be/wkXKGV9qJ6Y\n🎵Track : 개껌 발견 - https://youtu.be/ddHPZ_Ys0Sc\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n#예랑가랑 #캐스퍼 #중고차브이로그",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/OCVQdu_r5kc/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/OCVQdu_r5kc/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/OCVQdu_r5kc/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/OCVQdu_r5kc/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/OCVQdu_r5kc/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "OCVQdu_r5kc"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "9npwbMKhlFIFx6eBB_Hij7ZxKqs",
-            "id": "MTUxNzU1NzkxNjY2MTc1NTc5MTY2NjAwMDk2MA",
-            "snippet": {
-                "publishedAt": "2025-08-21T15:54:26+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "기분이 좋을 때 이 춤을 춰 보세요",
-                "description": "Music provided by 브금대통령\nTrack : Toy Blocks - https://youtu.be/RddUQhxDrHg",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/-C4rQD-qpfM/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/-C4rQD-qpfM/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/-C4rQD-qpfM/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/-C4rQD-qpfM/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/-C4rQD-qpfM/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "-C4rQD-qpfM"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "er7C2GBhZSV5CvsHeX89dAz0GPU",
-            "id": "MTUxNzU1Njg2MzMwMTc1NTY4NjMzMDAwMDI4OA",
-            "snippet": {
-                "publishedAt": "2025-08-20T10:38:50+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "포켓몬 팝업스토어 놀러갔다가 비싼 랜덤가챠를 해버렸습니다...",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/m5ekAkemums ]\n\nprovided by 브금대통령\n🎵Track : Tom's Plan - https://youtu.be/OU1BAKThMl4\n🎵Track : 햄스터의 모험 - https://youtu.be/xfFzi-ryDVQ\n🎵Track : Prank Music - https://youtu.be/yNVXBka9BNI\n🎵Track : 안졸리나 졸리다 - https://youtu.be/NNKNQMeWhm4\n🎵Track : Confusing Road - https://youtu.be/ydPppyQQdPc\n🎵Track : 조별과제 - https://youtu.be/wLuWmPrJkSk\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n#예랑가랑 #포켓몬 #포켓몬팝업",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/QT771FyFBGU/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/QT771FyFBGU/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/QT771FyFBGU/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/QT771FyFBGU/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/QT771FyFBGU/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "QT771FyFBGU"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "ZO72jtw-ugE47eiihNlMKSe0RVo",
-            "id": "MTUxNzU1MzAyNDM5MTc1NTMwMjQzOTAwMDg2Mw",
-            "snippet": {
-                "publishedAt": "2025-08-16T00:00:39+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "밀린 방학숙제 하듯... 올 해 여름을 담아 다이어리 쓰기!",
-                "description": "나중에 시간이 많이 흘렀을 때 뭔가를 추억할 수 있는 수단이 있다는 건 정말 행복한 것 같아요!\n그런 매력 때문에 다이어리를 계속 쓰게 되나 봅니다...\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n🎵Music provided by 브금대통령\nTrack : 댕청댕청 - https://www.youtube.com/watch?v=5qEI_xTPa-Q\nTrack : Kid's Room 2 - https://youtu.be/r6bG5fLfnao\n\n#예랑가랑 #다이어리꾸미기 #다꾸",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "WkcquZp4LF4"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "L8ITONaAnnC9MhjRTv3UDLTAkJM",
-            "id": "MTE3NTUyODc4MTMxNzU1Mjg3ODEzMDAwNTgx",
-            "snippet": {
-                "publishedAt": "2025-08-15T19:56:53+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "밀린 방학숙제 하듯... 올 해 여름을 담아 다이어리 쓰기!",
-                "description": "나중에 시간이 많이 흘렀을 때 뭔가를 추억할 수 있는 수단이 있다는 건 정말 행복한 것 같아요!\n그런 매력 때문에 다이어리를 계속 쓰게 되나 봅니다...\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n🎵Music provided by 브금대통령\nTrack : 댕청댕청 - https://www.youtube.com/watch?v=5qEI_xTPa-Q\nTrack : Kid's Room 2 - https://youtu.be/r6bG5fLfnao\n\n#예랑가랑 #다이어리꾸미기 #다꾸",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/WkcquZp4LF4/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "WkcquZp4LF4"
-                    },
-                    "playlistId": "PLC2BJSzGp61mcSTU6Lu3HOkkJD3DJkccC"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "YamFfsIReilNR-HZue7jjCVHJG4",
-            "id": "MTE3NTUwOTk5ODQxNzU1MDk5OTg0MDAwMTg4",
-            "snippet": {
-                "publishedAt": "2025-08-13T15:46:24+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "[예랑가랑] 서면 롯백 포켓몬 팝업 다녀온 썰 + 성의없는 이름 포켓몬 월드컵 + 옥토대디 게임 + 간식 먹으며 노가리",
-                "description": "[250810] 예랑가랑 라이브 풀버전입니다.\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n#예랑가랑",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/m5ekAkemums/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/m5ekAkemums/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/m5ekAkemums/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/m5ekAkemums/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/m5ekAkemums/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "m5ekAkemums"
-                    },
-                    "playlistId": "PLC2BJSzGp61nihxm7MfGjX6WmfCPmCTvE"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "O-ca0P4uSdNoVoh5GVtXVgqfxyc",
-            "id": "MTE3NTUwODQxNjgxNzU1MDg0MTY4MDAwNjAy",
-            "snippet": {
-                "publishedAt": "2025-08-13T11:22:48+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "리뷰왕 김가인의 다이소 화장품 리뷰! 피부과 부럽지 않은 관리가 된다고?!",
-                "description": "뷰티는 잘 몰라요.\n그래서 편집이 아주 오리걸리고 힘들었어요.\n하지만 해냈어요. 매우 뿌듯해요.\n\n\n.\nMusic provided by 브금대통령\nTrack : 비틀비틀 - https://youtu.be/kkTYGStJ968\nTrack : 용서못해 - https://youtu.be/b3goSYOwtyo\n.\n[Video Source Support]\nYoutube channel \"freeticon\"\n.\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n#예랑가랑",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "SzJtXyfJk5A"
-                    },
-                    "playlistId": "PLC2BJSzGp61m41_6c4GRHpK6EQ6j9Ge9k"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "-xtdOkNlAoRdLukQPoRQZTPzUkc",
-            "id": "MTUxNzU1MDg0MTY4MTc1NTA4NDE2ODAwMDMyMQ",
-            "snippet": {
-                "publishedAt": "2025-08-13T11:22:48+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "리뷰왕 김가인의 다이소 화장품 리뷰! 피부과 부럽지 않은 관리가 된다고?!",
-                "description": "뷰티는 잘 몰라요.\n그래서 편집이 아주 오리걸리고 힘들었어요.\n하지만 해냈어요. 매우 뿌듯해요.\n\n\n.\nMusic provided by 브금대통령\nTrack : 비틀비틀 - https://youtu.be/kkTYGStJ968\nTrack : 용서못해 - https://youtu.be/b3goSYOwtyo\n.\n[Video Source Support]\nYoutube channel \"freeticon\"\n.\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n#예랑가랑",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/SzJtXyfJk5A/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "SzJtXyfJk5A"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "27KIhZ16qMXq36nVSBeaG8Ds2T8",
-            "id": "MTE3NTQ5MTY1MTYxNzU0OTE2NTE2MDAwMjk2",
-            "snippet": {
-                "publishedAt": "2025-08-11T12:48:36+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "🙇‍♂️ 림월드 2회차! 모두 살려주겠어...!",
-                "description": "[250805] 가인저쏘제 치지직 개인라이브입니다.\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n#예랑가랑",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/EkmYLuB_-Mo/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/EkmYLuB_-Mo/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/EkmYLuB_-Mo/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/EkmYLuB_-Mo/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/EkmYLuB_-Mo/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "EkmYLuB_-Mo"
-                    },
-                    "playlistId": "PLC2BJSzGp61nBkYEpaDfymIyPiZG8G0fR"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "uhnXcsYEGn4a1KidJh0TNZwq_RE",
-            "id": "MTUxNzU0Nzk1NzMxMTc1NDc5NTczMTAwMDE5Nw",
-            "snippet": {
-                "publishedAt": "2025-08-10T03:15:31+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "육회랑 찰떡궁합이라는 비빔라면 두가지 맛보기",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/f2Eorf77mKA ]\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\nprovided by 브금대통령\n🎵Track : Tom's Plan - https://youtu.be/OU1BAKThMl4\n🎵Track : Prank Music - https://youtu.be/yNVXBka9BNI\n🎵Track : 유랑단 - https://youtu.be/QPgOUBsallE\n🎵Track : Confusing Road - https://youtu.be/ydPppyQQdPc\n🎵Track : 햄스터의 모험 - https://youtu.be/xfFzi-ryDVQ\n🎵Track : 조별과제 - https://youtu.be/wLuWmPrJkSk\n🎵Track : 안졸리나 졸리다 - https://youtu.be/NNKNQMeWhm4\n🎵Track : 쳇바퀴 인생 - https://youtu.be/jpo3kYQpTZs​\n\n#예랑가랑 #육회비빔면 #비빔라면",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "XsctRbk1EZc"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "NxdNPhb-sV1TLJxu1sSGajSvNNg",
-            "id": "MTE3NTQ3OTU3MzExNzU0Nzk1NzMxMDAwMDY1",
-            "snippet": {
-                "publishedAt": "2025-08-10T03:15:31+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "육회랑 찰떡궁합이라는 비빔라면 두가지 맛보기",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/f2Eorf77mKA ]\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\nprovided by 브금대통령\n🎵Track : Tom's Plan - https://youtu.be/OU1BAKThMl4\n🎵Track : Prank Music - https://youtu.be/yNVXBka9BNI\n🎵Track : 유랑단 - https://youtu.be/QPgOUBsallE\n🎵Track : Confusing Road - https://youtu.be/ydPppyQQdPc\n🎵Track : 햄스터의 모험 - https://youtu.be/xfFzi-ryDVQ\n🎵Track : 조별과제 - https://youtu.be/wLuWmPrJkSk\n🎵Track : 안졸리나 졸리다 - https://youtu.be/NNKNQMeWhm4\n🎵Track : 쳇바퀴 인생 - https://youtu.be/jpo3kYQpTZs​\n\n#예랑가랑 #육회비빔면 #비빔라면",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/XsctRbk1EZc/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "XsctRbk1EZc"
-                    },
-                    "playlistId": "PLC2BJSzGp61m41_6c4GRHpK6EQ6j9Ge9k"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "0BZ30k8kwRDwmgG5W8vTkvs_AYA",
-            "id": "MTUxNzU0NDc2NjE4MTc1NDQ3NjYxODAwMDg4Mg",
-            "snippet": {
-                "publishedAt": "2025-08-06T10:36:58+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "온 몸을 결박스트랩으로 묶은 채 자고 싶어요",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/f2Eorf77mKA ]\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n🎵Music provided by 브금대통령\n🎵Track : 고양이 앞발 - https://youtu.be/AkoEyQAmL8A\n🎵Track : Tom's Plan 2 - https://youtu.be/dQl76P95PQM\n\n#예랑가랑 #잠버릇 #수면다원검사",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "Eq8SeZO8loo"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "BTHW-9smm-8o0ZNkCrRnHWwFulk",
-            "id": "MTE3NTQ0NzY2MTcxNzU0NDc2NjE3MDAwNTA1",
-            "snippet": {
-                "publishedAt": "2025-08-06T10:36:57+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "온 몸을 결박스트랩으로 묶은 채 자고 싶어요",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/f2Eorf77mKA ]\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n🎵Music provided by 브금대통령\n🎵Track : 고양이 앞발 - https://youtu.be/AkoEyQAmL8A\n🎵Track : Tom's Plan 2 - https://youtu.be/dQl76P95PQM\n\n#예랑가랑 #잠버릇 #수면다원검사",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/Eq8SeZO8loo/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "Eq8SeZO8loo"
-                    },
-                    "playlistId": "PLC2BJSzGp61m41_6c4GRHpK6EQ6j9Ge9k"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "wVWLJDI01YieFiPrVhVkjAunAwM",
-            "id": "MTUxNzU0NDYyNzQxMTc1NDQ2Mjc0MTAwMDk3Mw",
-            "snippet": {
-                "publishedAt": "2025-08-06T06:45:41+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "맨궁둥이야",
-                "description": "",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/vYAJgB0zcic/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/vYAJgB0zcic/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/vYAJgB0zcic/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/vYAJgB0zcic/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/vYAJgB0zcic/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "vYAJgB0zcic"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "V0IGiZPRj9gG8tnlsuIQ2XD-gMc",
-            "id": "MTE3NTQzMjU5MTYxNzU0MzI1OTE2MDAwMzE4",
-            "snippet": {
-                "publishedAt": "2025-08-04T16:45:16+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "🤷‍♀️모니터 화면속에 들어가서 살고 싶다. 화산의 딸 3회차(엔딩)",
-                "description": "[250801] 예라랑 치지직 개인 라이브입니다.\n\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n#예랑가랑",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/UUC13yP5luI/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/UUC13yP5luI/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/UUC13yP5luI/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/UUC13yP5luI/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/UUC13yP5luI/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "UUC13yP5luI"
-                    },
-                    "playlistId": "PLC2BJSzGp61nBkYEpaDfymIyPiZG8G0fR"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "OaOBqr6CzifuQNz6_nkTHqltyc8",
-            "id": "MTUxNzU0MjA4MTYyMTc1NDIwODE2MjAwMDMyMQ",
-            "snippet": {
-                "publishedAt": "2025-08-03T08:02:42+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "오레타치노 니혼고와 사이코다-!",
-                "description": "",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/9H1n_h6uiKE/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/9H1n_h6uiKE/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/9H1n_h6uiKE/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/9H1n_h6uiKE/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/9H1n_h6uiKE/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "9H1n_h6uiKE"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "XPui3u0AVWnDmJmhT-_gchHnrgk",
-            "id": "MTUxNzU0MDkyODY2MTc1NDA5Mjg2NjAwMDUwNw",
-            "snippet": {
-                "publishedAt": "2025-08-02T00:01:06+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "여름휴가 하루 전 계획 변경! 여권만 챙겨서 대마도로 갑니다🚤",
-                "description": "폭우 예보에... 친구 한 명은 아프고...\n이렇게 된 김에 해외여행 가는 기분이나 내자!!!!!!!!!! 결정하고\n7월18일~19일 동안 짧게 다녀온 대마도 브이로그입니다.\n정말 배편과 숙소만 예약하고 간 여행이었는데 생각보다 너~~~무 재미있었습니다!!!!!!\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n🎵Music provided by 브금대통령\n🎵Track : Just Play - https://youtu.be/mc4a12EmeIc\n🎵Track :  하얀 강아지 - https://youtu.be/2juA_2_uvCw\n🎵Track : 용감한 햄스터 -  https://youtu.be/Rtf9-0lL0KA\n🎵Track : 여름방학 - https://youtu.be/jcfba9_V9Uw\n\n#예랑가랑 #대마도 #쓰시마",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/46iRIEDDRSI/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/46iRIEDDRSI/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/46iRIEDDRSI/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/46iRIEDDRSI/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/46iRIEDDRSI/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "46iRIEDDRSI"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "bCuW8Jqhzy1NTndTtphrtra455Q",
-            "id": "MTE3NTQwNDg2NjgxNzU0MDQ4NjY4MDAwNTg0",
-            "snippet": {
-                "publishedAt": "2025-08-01T11:44:28+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "🙇‍♂️ 자유부인 김가인",
-                "description": "[250722] 가인저쏘제 치지직 개인라이브 입니다.\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n#예랑가랑",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/fLMg5V2rJ7g/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/fLMg5V2rJ7g/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/fLMg5V2rJ7g/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/fLMg5V2rJ7g/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/fLMg5V2rJ7g/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "fLMg5V2rJ7g"
-                    },
-                    "playlistId": "PLC2BJSzGp61nBkYEpaDfymIyPiZG8G0fR"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "BeDsy-svLI6OzvXQL7a60YN7BHs",
-            "id": "MTUxNzUzODY4NzEyMTc1Mzg2ODcxMjAwMDQwMQ",
-            "snippet": {
-                "publishedAt": "2025-07-30T09:45:12+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "애니과 전공을 살려 이런저런 스토리 구상하기",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/FmpXXSrHWE8 ]\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n🎵Music provided by 브금대통령\n🎵Track : 참새 - https://youtu.be/u7rnqR0BB3M\n🎵Track : Tom's Plan 2 - https://youtu.be/dQl76P95PQM\n🎵Track : 뚱이의 낮잠 - https://youtu.be/Zj_bzOx_csc\n🎵Track : Scrooge and Gold - https://youtu.be/voHeELfixks\n\n#예랑가랑 #걸스토크 #작품회의라이브",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "upload"
-            },
-            "contentDetails": {
-                "upload": {
-                    "videoId": "xtCa6TNUjnE"
-                }
-            }
-        },
-        {
-            "kind": "youtube#activity",
-            "etag": "pn3Jwu1KwG8owYbY9GAPx-he96g",
-            "id": "MTE3NTM4Njg3MTExNzUzODY4NzExMDAwNjkx",
-            "snippet": {
-                "publishedAt": "2025-07-30T09:45:11+00:00",
-                "channelId": "UClUE7d0UQ7dhLjK1r6xpG9w",
-                "title": "애니과 전공을 살려 이런저런 스토리 구상하기",
-                "description": "😎라이브 풀버전은 멤버쉽 가입 후 시청 가능합니다!\n[라이브 / https://youtu.be/FmpXXSrHWE8 ]\n\n＊치지직 / 예린 https://chzzk.naver.com/0706595e7029166c52bf683bce147a54\n                    가인 https://chzzk.naver.com/4e18ee873780515354fd95e1cc8b2287\n＊인스타그램 / https://www.instagram.com/gainyerin\n＊팬카페 / https://cafe.naver.com/yeringainu\n＊메일 / yeneex2@naver.com\n＊광고문의 / gainyerin@sandboxnetwork.net\n\n🎵Music provided by 브금대통령\n🎵Track : 참새 - https://youtu.be/u7rnqR0BB3M\n🎵Track : Tom's Plan 2 - https://youtu.be/dQl76P95PQM\n🎵Track : 뚱이의 낮잠 - https://youtu.be/Zj_bzOx_csc\n🎵Track : Scrooge and Gold - https://youtu.be/voHeELfixks\n\n#예랑가랑 #걸스토크 #작품회의라이브",
-                "thumbnails": {
-                    "default": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/default.jpg",
-                        "width": 120,
-                        "height": 90
-                    },
-                    "medium": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/mqdefault.jpg",
-                        "width": 320,
-                        "height": 180
-                    },
-                    "high": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/hqdefault.jpg",
-                        "width": 480,
-                        "height": 360
-                    },
-                    "standard": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/sddefault.jpg",
-                        "width": 640,
-                        "height": 480
-                    },
-                    "maxres": {
-                        "url": "https://i.ytimg.com/vi/xtCa6TNUjnE/maxresdefault.jpg",
-                        "width": 1280,
-                        "height": 720
-                    }
-                },
-                "channelTitle": "예랑가랑",
-                "type": "playlistItem"
-            },
-            "contentDetails": {
-                "playlistItem": {
-                    "resourceId": {
-                        "kind": "youtube#video",
-                        "videoId": "xtCa6TNUjnE"
-                    },
-                    "playlistId": "PLC2BJSzGp61m41_6c4GRHpK6EQ6j9Ge9k"
-                }
-            }
-        }
-    ],
+    "kind": "youtube#playlistListResponse",
+    "etag": "U1vlmH6eD73edtG7UgHnf1CTRnM",
     "nextPageToken": "CBkQAA",
     "pageInfo": {
-        "totalResults": 60,
+        "totalResults": 182,
         "resultsPerPage": 25
-    }
+    },
+    "items": [
+        {
+            "kind": "youtube#playlist",
+            "etag": "EHc0NtoBjVSXSPszdmXlxPrrw6E",
+            "id": "PLOU2XLYxmsILRtuA9dCdBy-2PfeUR4pFd",
+            "snippet": {
+                "publishedAt": "2025-07-21T18:36:09.007518Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "People of AI Podcast",
+                "description": "Welcome to the people of AI podcast, showcasing inspiring people solving problems, using Artificial Intelligence.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/AM3yzTDW65U/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/AM3yzTDW65U/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/AM3yzTDW65U/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/AM3yzTDW65U/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/AM3yzTDW65U/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "People of AI Podcast",
+                    "description": "Welcome to the people of AI podcast, showcasing inspiring people solving problems, using Artificial Intelligence."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 36
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "tkh2-T_87eFZr_3h6VrlFKMcI88",
+            "id": "PLOU2XLYxmsIIAPgM8FmtEcFTXLLzmh4DK",
+            "snippet": {
+                "publishedAt": "2025-06-25T18:02:02.724753Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Getting started with Agent Developer Kit (ADK)",
+                "description": "Building complex, production-ready AI agents, especially multi-modal or multi-agent systems, can be challenging. Introducing the Agent Developer Kit (ADK), a new open-source project from Google designed to simplify this process based on Google's internal experience. ADK provides a powerful, open foundation (model-agnostic, deployment-agnostic, interoperable) that makes agent development feel like software development, complete with native multi-modal streaming and easy local debugging via a built-in UI. Watch this playlist to learn how Agent Developer Kit (ADK) can help you in your developer projects.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/zgrOwow_uTQ/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/zgrOwow_uTQ/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/zgrOwow_uTQ/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/zgrOwow_uTQ/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/zgrOwow_uTQ/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Getting started with Agent Developer Kit (ADK)",
+                    "description": "Building complex, production-ready AI agents, especially multi-modal or multi-agent systems, can be challenging. Introducing the Agent Developer Kit (ADK), a new open-source project from Google designed to simplify this process based on Google's internal experience. ADK provides a powerful, open foundation (model-agnostic, deployment-agnostic, interoperable) that makes agent development feel like software development, complete with native multi-modal streaming and easy local debugging via a built-in UI. Watch this playlist to learn how Agent Developer Kit (ADK) can help you in your developer projects."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 10
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "bhYU_vHXP5PV2r2Vwnc4KitBnj8",
+            "id": "PLOU2XLYxmsIKMiULlUS0vuAna7d7Uz2JW",
+            "snippet": {
+                "publishedAt": "2025-06-14T01:00:38.47726Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Ask a Google Engineer",
+                "description": "Here are some questions we've asked Google Engineers.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/eGsKwMSA6Ic/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/eGsKwMSA6Ic/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/eGsKwMSA6Ic/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/eGsKwMSA6Ic/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/eGsKwMSA6Ic/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Ask a Google Engineer",
+                    "description": "Here are some questions we've asked Google Engineers."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 3
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "qYBXI7t1eVRD-RXfvA3j3t3QyLM",
+            "id": "PLOU2XLYxmsIIJoHc47Lg92gfgzZPyfW7Y",
+            "snippet": {
+                "publishedAt": "2025-05-19T17:58:41.74978Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "AI Deep Dives with Logan on the Release Notes Podcast",
+                "description": "The latest in Google's AI tech from the people who work on it every day. Listen in with host Logan Kilpatrick (@OfficialLoganK) as he deep dives with the minds behind the cutting edge of Google AI tech, from the stories of launching new models to the future of products and everything in between. Listen to this podcast: Apple Podcasts → https://goo.gle/3Bm7QzQ Spotify → https://goo.gle/3ZL3ADl",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/H6ZXujE1qBA/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/H6ZXujE1qBA/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/H6ZXujE1qBA/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/H6ZXujE1qBA/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "AI Deep Dives with Logan on the Release Notes Podcast",
+                    "description": "The latest in Google's AI tech from the people who work on it every day. Listen in with host Logan Kilpatrick (@OfficialLoganK) as he deep dives with the minds behind the cutting edge of Google AI tech, from the stories of launching new models to the future of products and everything in between. Listen to this podcast: Apple Podcasts → https://goo.gle/3Bm7QzQ Spotify → https://goo.gle/3ZL3ADl"
+                }
+            },
+            "contentDetails": {
+                "itemCount": 13
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "5kmAP6M1Euv4r6r8vh8K2itDogA",
+            "id": "PLOU2XLYxmsIKLku3zKhoF_pVHsxkTun4S",
+            "snippet": {
+                "publishedAt": "2025-05-09T22:04:34.928372Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google I/O 2025 Recaps",
+                "description": "Catch the highlights from Google I/O 2025! Get the latest innovations, announcements, and exciting moments from the event. Stay up to date with the most important trends and breakthroughs.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/EMZuKqr69Y8/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/EMZuKqr69Y8/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/EMZuKqr69Y8/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/EMZuKqr69Y8/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/EMZuKqr69Y8/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google I/O 2025 Recaps",
+                    "description": "Catch the highlights from Google I/O 2025! Get the latest innovations, announcements, and exciting moments from the event. Stay up to date with the most important trends and breakthroughs."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 8
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "wjw_iyNhMZn1MdW0X7k9mEsezLE",
+            "id": "PLOU2XLYxmsIKKveZ15WFAtCs9H6gcts2_",
+            "snippet": {
+                "publishedAt": "2025-04-24T20:09:05.98254Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Dialogues at Google I/O 2025",
+                "description": "Dive into the dialogue sessions from Google I/O 2025. Gain insights directly from experts across various tech domains.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Dialogues at Google I/O 2025",
+                    "description": "Dive into the dialogue sessions from Google I/O 2025. Gain insights directly from experts across various tech domains."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 8
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "DATjevmSKVA8HPi7mvdG8rWJRGc",
+            "id": "PLOU2XLYxmsIJEQRQDtuYKVUmxYvRfWN5m",
+            "snippet": {
+                "publishedAt": "2025-04-24T19:39:38.97463Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google I/O 2025 Livestreams",
+                "description": "Don't miss out – click Notify me on these livestreams to be alerted when the streams start! Join us on May 20-21 for live sessions from Google I/O 2025. Hear about product announcements and advancements from Google experts and amazing guest speakers.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/o8NiE3XMPrM/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/o8NiE3XMPrM/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/o8NiE3XMPrM/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/o8NiE3XMPrM/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/o8NiE3XMPrM/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google I/O 2025 Livestreams",
+                    "description": "Don't miss out – click Notify me on these livestreams to be alerted when the streams start! Join us on May 20-21 for live sessions from Google I/O 2025. Hear about product announcements and advancements from Google experts and amazing guest speakers."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 10
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "6dexLq1F_HrIP7asoizMDVoRSlY",
+            "id": "PLOU2XLYxmsIL4mCDJICu2vLPNw-zdcGAt",
+            "snippet": {
+                "publishedAt": "2025-04-24T19:05:26.646118Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google I/O 2025 - All Sessions",
+                "description": "Explore all the sessions from Google I/O 2025! 🚀 From AI breakthroughs and web innovations to mobile development and cloud advancements, dive into expert-led talks, technical deep dives, and hands-on demos. Whether you're a seasoned developer or just getting started, find the insights and tools to build the future.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/GjvgtwSOCao/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/GjvgtwSOCao/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/GjvgtwSOCao/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/GjvgtwSOCao/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/GjvgtwSOCao/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google I/O 2025 - All Sessions",
+                    "description": "Explore all the sessions from Google I/O 2025! 🚀 From AI breakthroughs and web innovations to mobile development and cloud advancements, dive into expert-led talks, technical deep dives, and hands-on demos. Whether you're a seasoned developer or just getting started, find the insights and tools to build the future."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 82
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "R_U8IgVIOI7mT1Z0rGXruZ4tzb8",
+            "id": "PLOU2XLYxmsIIuDZXFpPEM85OReP_NV3tI",
+            "snippet": {
+                "publishedAt": "2025-04-02T20:09:39.267058Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Gemma 3: From zero to hero",
+                "description": "Google product experts demonstrate how you can build projects using Gemma 3, the latest state-of-the-art open models built from the same research and technology used to create the Gemini models.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/eJFJRyXEHZ0/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/eJFJRyXEHZ0/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/eJFJRyXEHZ0/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/eJFJRyXEHZ0/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/eJFJRyXEHZ0/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Gemma 3: From zero to hero",
+                    "description": "Google product experts demonstrate how you can build projects using Gemma 3, the latest state-of-the-art open models built from the same research and technology used to create the Gemini models."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 14
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "VP-i6Xz2kXsN2LLTVs6od8U92hM",
+            "id": "PLOU2XLYxmsILOkAPDwRqvbiReWbIcLC4k",
+            "snippet": {
+                "publishedAt": "2025-04-01T18:05:46.810282Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Gemma Developer Day Paris",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/LdwSzzSnspM/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/LdwSzzSnspM/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/LdwSzzSnspM/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/LdwSzzSnspM/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/LdwSzzSnspM/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Gemma Developer Day Paris",
+                    "description": ""
+                }
+            },
+            "contentDetails": {
+                "itemCount": 19
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "0Wn_TLw1ltN5G4pvxImyKAWAalM",
+            "id": "PLOU2XLYxmsIIGds4tPR-9Q56xVTxPpYW2",
+            "snippet": {
+                "publishedAt": "2025-02-28T18:45:09.498767Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "AI at Google I/O 2025",
+                "description": "Explore the AI stack sessions from Google I/O 2025 Google I/O 2025! Learn about the latest advancements in machine learning and artificial intelligence and discover how to integrate AI/ML into your projects.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/Uh-7YX8tkxI/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "AI at Google I/O 2025",
+                    "description": "Explore the AI stack sessions from Google I/O 2025 Google I/O 2025! Learn about the latest advancements in machine learning and artificial intelligence and discover how to integrate AI/ML into your projects."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 22
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "T0dbgocC_7zoHxcGcr5GK1rz0y4",
+            "id": "PLOU2XLYxmsIL7-SZlT0UHBWEG3DBwbaoA",
+            "snippet": {
+                "publishedAt": "2025-01-27T20:34:42.454861Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google Summer of Code: Information",
+                "description": "Google Summer of Code (GSoC) is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors.  View the videos and learn some tips and tricks for getting started with GSoC!",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/85vwk-Sqa5E/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/85vwk-Sqa5E/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/85vwk-Sqa5E/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/85vwk-Sqa5E/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google Summer of Code: Information",
+                    "description": "Google Summer of Code (GSoC) is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors.  View the videos and learn some tips and tricks for getting started with GSoC!"
+                }
+            },
+            "contentDetails": {
+                "itemCount": 10
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "iZ5SVcEwclDbREaGY-k4EkZ1K_s",
+            "id": "PLOU2XLYxmsIJ5kxKS2DO7y-X8EecbFT7g",
+            "snippet": {
+                "publishedAt": "2025-01-27T20:03:16.119138Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google Summer of Code: Organizations",
+                "description": "Google Summer of Code (GSoC) is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors.  View the videos and get to know our mentoring organizations!",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/p6xdQInKZh8/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/p6xdQInKZh8/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/p6xdQInKZh8/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/p6xdQInKZh8/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/p6xdQInKZh8/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google Summer of Code: Organizations",
+                    "description": "Google Summer of Code (GSoC) is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors.  View the videos and get to know our mentoring organizations!"
+                }
+            },
+            "contentDetails": {
+                "itemCount": 26
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "gSEBAJOwVVhv-VevpeFCu9qUqy4",
+            "id": "PLOU2XLYxmsIKWMJkzjQJnZuORjXVXB2Ky",
+            "snippet": {
+                "publishedAt": "2024-12-20T20:02:37.560882Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google Wallet Developer Livestreams",
+                "description": "Welcome to the official Google Wallet developer livestream playlist! Join us as we dive deep into the world of Google Wallet development. In these livestreams, we'll have engaging conversations with experts, unveil the latest features of the Google Wallet API, and showcase innovative ways to integrate them into your apps. Stay ahead of the curve and gain valuable insights to enhance your app development with Google Wallet.\n\nWhat you can expect:\n\n- In-depth discussions: We'll explore the intricacies of the Google Wallet API and discuss best practices for implementation.\n\n- Exclusive interviews: Hear from special guests, including industry leaders and Googlers, who will share their insights and expertise.\n\n- New feature reveals: Be the first to know about the latest additions to the Google Wallet API and learn how to leverage them to create compelling user experiences.\n\n- Creative use cases: Discover innovative ways to use Google Wallet features to engage your users and enhance their digital interactions.\n\nSave this playlist to stay up-to-date on the latest Google Wallet developments and unlock the full potential of your apps. Don't miss out on these valuable resources and the opportunity to connect with the Google Wallet developer community! Join us on this exciting journey and be a part of the future of digital payments with Google Wallet!\n\n#GoogleWallet #Developers #GoogleforDevelopers",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/9_GiWxsIwrE/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/9_GiWxsIwrE/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/9_GiWxsIwrE/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/9_GiWxsIwrE/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/9_GiWxsIwrE/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google Wallet Developer Livestreams",
+                    "description": "Welcome to the official Google Wallet developer livestream playlist! Join us as we dive deep into the world of Google Wallet development. In these livestreams, we'll have engaging conversations with experts, unveil the latest features of the Google Wallet API, and showcase innovative ways to integrate them into your apps. Stay ahead of the curve and gain valuable insights to enhance your app development with Google Wallet.\n\nWhat you can expect:\n\n- In-depth discussions: We'll explore the intricacies of the Google Wallet API and discuss best practices for implementation.\n\n- Exclusive interviews: Hear from special guests, including industry leaders and Googlers, who will share their insights and expertise.\n\n- New feature reveals: Be the first to know about the latest additions to the Google Wallet API and learn how to leverage them to create compelling user experiences.\n\n- Creative use cases: Discover innovative ways to use Google Wallet features to engage your users and enhance their digital interactions.\n\nSave this playlist to stay up-to-date on the latest Google Wallet developments and unlock the full potential of your apps. Don't miss out on these valuable resources and the opportunity to connect with the Google Wallet developer community! Join us on this exciting journey and be a part of the future of digital payments with Google Wallet!\n\n#GoogleWallet #Developers #GoogleforDevelopers"
+                }
+            },
+            "contentDetails": {
+                "itemCount": 14
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "M5qBnmFylcNIPAtom0iEPGb80cQ",
+            "id": "PLOU2XLYxmsIKJ2FyosbjOW1vdoB2YEV6m",
+            "snippet": {
+                "publishedAt": "2024-12-06T17:52:19.660806Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google Pay DevBytes",
+                "description": "If you're looking to integrate Google Pay into your application, we've created a series of informative videos to guide you through the process. These videos will provide you with step-by-step instructions on how to implement exciting Google Pay features, such as the dynamic button API and Autofill, which can greatly enhance the user experience within your app.\n\nAdditionally, the videos will delve into best practices for testing your Google Pay integration, ensuring that it functions seamlessly for all users. We'll also cover troubleshooting techniques, equipping you with the knowledge to quickly identify and resolve any issues that may arise during the integration process. By the end of these videos, you'll have the expertise to confidently add Google Pay to your app and provide your users with a secure and convenient payment option.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/Gs112JPIsgM/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/Gs112JPIsgM/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/Gs112JPIsgM/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/Gs112JPIsgM/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/Gs112JPIsgM/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google Pay DevBytes",
+                    "description": "If you're looking to integrate Google Pay into your application, we've created a series of informative videos to guide you through the process. These videos will provide you with step-by-step instructions on how to implement exciting Google Pay features, such as the dynamic button API and Autofill, which can greatly enhance the user experience within your app.\n\nAdditionally, the videos will delve into best practices for testing your Google Pay integration, ensuring that it functions seamlessly for all users. We'll also cover troubleshooting techniques, equipping you with the knowledge to quickly identify and resolve any issues that may arise during the integration process. By the end of these videos, you'll have the expertise to confidently add Google Pay to your app and provide your users with a secure and convenient payment option."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 9
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "A90sn6SLaJiSAfHL8Gukk1s4ubQ",
+            "id": "PLOU2XLYxmsIK24PbXXVKhEui2wlnHzOFf",
+            "snippet": {
+                "publishedAt": "2024-11-11T19:54:47.867525Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Open Health Stack Series",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/aPRvy7-hlgU/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/aPRvy7-hlgU/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/aPRvy7-hlgU/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/aPRvy7-hlgU/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/aPRvy7-hlgU/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Open Health Stack Series",
+                    "description": ""
+                }
+            },
+            "contentDetails": {
+                "itemCount": 8
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "ZM7BbPjBDBAFL3mQJ7ZHQYaaOzg",
+            "id": "PLOU2XLYxmsIJaBN7PO0i18eNyGCtB8XQp",
+            "snippet": {
+                "publishedAt": "2024-11-04T20:44:48.778856Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Women in AI Summit 2024",
+                "description": "Discover what the Women in AI Summit 2024 has to offer from various sessions and workshops to choose from to expand your skills. Find videos on the latest AI technology, news, industry insights, and more!",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/P2TA9ebeIXY/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/P2TA9ebeIXY/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/P2TA9ebeIXY/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/P2TA9ebeIXY/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/P2TA9ebeIXY/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Women in AI Summit 2024",
+                    "description": "Discover what the Women in AI Summit 2024 has to offer from various sessions and workshops to choose from to expand your skills. Find videos on the latest AI technology, news, industry insights, and more!"
+                }
+            },
+            "contentDetails": {
+                "itemCount": 10
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "IKUS1L4S08qGsBHSkWM6eOOOZKI",
+            "id": "PLOU2XLYxmsIKOyXflnuPK-qe32hZLc2HB",
+            "snippet": {
+                "publishedAt": "2024-10-16T00:19:19.186098Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Gemma Developer Day Tokyo",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/ueACBZDrbTY/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/ueACBZDrbTY/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/ueACBZDrbTY/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/ueACBZDrbTY/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/ueACBZDrbTY/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Gemma Developer Day Tokyo",
+                    "description": ""
+                }
+            },
+            "contentDetails": {
+                "itemCount": 14
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "vZsaB2O0yphOHomQ6GIf_z8aopM",
+            "id": "PLOU2XLYxmsII6-a8L0Wtw87aJjonTbr2C",
+            "snippet": {
+                "publishedAt": "2024-09-23T16:59:13.588786Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Project Gameface",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/WKr8qOJvNas/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/WKr8qOJvNas/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/WKr8qOJvNas/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/WKr8qOJvNas/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/WKr8qOJvNas/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Project Gameface",
+                    "description": ""
+                }
+            },
+            "contentDetails": {
+                "itemCount": 5
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "Lf_AtDsTLh5rAebXPnJzMqshN6Q",
+            "id": "PLOU2XLYxmsILyuEj2Ku3wZgmzSFOtZ5fR",
+            "snippet": {
+                "publishedAt": "2024-09-19T22:15:04.655544Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google Developer News",
+                "description": "Welcome to the Google Developer News show! \n\nStay in the loop with the latest Google Developer news, updates, and announcements, all wrapped up in a fun and engaging playlist.  We'll cover everything you need to know, from AI advancements to cloud computing breakthroughs.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/0H0c1JHqTjg/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/0H0c1JHqTjg/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/0H0c1JHqTjg/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/0H0c1JHqTjg/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/0H0c1JHqTjg/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google Developer News",
+                    "description": "Welcome to the Google Developer News show! \n\nStay in the loop with the latest Google Developer news, updates, and announcements, all wrapped up in a fun and engaging playlist.  We'll cover everything you need to know, from AI advancements to cloud computing breakthroughs."
+                }
+            },
+            "contentDetails": {
+                "itemCount": 34
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "QT_17iZ4E0DR_VNJ8UAZhC28O_c",
+            "id": "PLOU2XLYxmsILTKLltkh859KJ9BizDvd_S",
+            "snippet": {
+                "publishedAt": "2024-08-19T16:00:00.421478Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Machine Learning Crash Course",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/SAUeGtyLsrk/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/SAUeGtyLsrk/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/SAUeGtyLsrk/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/SAUeGtyLsrk/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/SAUeGtyLsrk/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Machine Learning Crash Course",
+                    "description": ""
+                }
+            },
+            "contentDetails": {
+                "itemCount": 10
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "MSUNWbf-1Clf9d7RZ1_pxeL9Wf4",
+            "id": "PLOU2XLYxmsIJwaOASovpfbWKSHP8i38NX",
+            "snippet": {
+                "publishedAt": "2024-07-23T20:53:23.460817Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "2024 Solution Challenge Demo Day",
+                "description": "Check out the 2024 Solution Challenge Demo Day hosted by Google Developer Student Clubs (GDSC). Don't miss the opportunity to watch the top 10 finalists demo their projects supporting the UN Sustainable Development Goals and celebrate the Top 3 winning teams!\n\nLearn more about Google Developer Student Clubs by visiting https://goo.gle/gdsc",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/brV8mrBkswA/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/brV8mrBkswA/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/brV8mrBkswA/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/brV8mrBkswA/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/brV8mrBkswA/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "2024 Solution Challenge Demo Day",
+                    "description": "Check out the 2024 Solution Challenge Demo Day hosted by Google Developer Student Clubs (GDSC). Don't miss the opportunity to watch the top 10 finalists demo their projects supporting the UN Sustainable Development Goals and celebrate the Top 3 winning teams!\n\nLearn more about Google Developer Student Clubs by visiting https://goo.gle/gdsc"
+                }
+            },
+            "contentDetails": {
+                "itemCount": 4
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "Ju7mem6f87bYxgsVTqob-_hxxpQ",
+            "id": "PLOU2XLYxmsIL-LSajwT6_VviFWrDChEJX",
+            "snippet": {
+                "publishedAt": "2024-05-29T20:54:45.934039Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Live Google Pay integrations on Android",
+                "description": "Dive into the world of Google Pay integrations on Android with this live stream series! This comprehensive series covers everything you need to know to seamlessly collect payments in your Android apps. Join Domi and Jose as they chat with industry experts, explore diverse payment platforms and guide you through hands-on tutorials.\n\nWhat You'll Learn:\n- Google Pay Integration: From basic setup to advanced features like dynamic buttons.\n- Multiple Payment Platforms: Explore the integrations of Stripe, PayPal Braintree, Adyen and more.\n- Real-World Insights: Hear from developers and experts about their experiences and best practices.\n- Live Q&A: Get your questions answered in real-time during the live interactive sessions.\n\nWhether you're a beginner or an experienced developer, this playlist will empower you to build secure and user-friendly payment experiences for your Android applications. Hit that subscribe button and never miss an episode!\n\nFollow @GooglePayDevs on X for more content like this.\n\n#googlepay #android #payments",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/_GYgrWe_qDA/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/_GYgrWe_qDA/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/_GYgrWe_qDA/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/_GYgrWe_qDA/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/_GYgrWe_qDA/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Live Google Pay integrations on Android",
+                    "description": "Dive into the world of Google Pay integrations on Android with this live stream series! This comprehensive series covers everything you need to know to seamlessly collect payments in your Android apps. Join Domi and Jose as they chat with industry experts, explore diverse payment platforms and guide you through hands-on tutorials.\n\nWhat You'll Learn:\n- Google Pay Integration: From basic setup to advanced features like dynamic buttons.\n- Multiple Payment Platforms: Explore the integrations of Stripe, PayPal Braintree, Adyen and more.\n- Real-World Insights: Hear from developers and experts about their experiences and best practices.\n- Live Q&A: Get your questions answered in real-time during the live interactive sessions.\n\nWhether you're a beginner or an experienced developer, this playlist will empower you to build secure and user-friendly payment experiences for your Android applications. Hit that subscribe button and never miss an episode!\n\nFollow @GooglePayDevs on X for more content like this.\n\n#googlepay #android #payments"
+                }
+            },
+            "contentDetails": {
+                "itemCount": 8
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "rDIIrYyF5cGETITiTl5mGZ1seR8",
+            "id": "PLOU2XLYxmsIKqBxmhYnTAiY2JRkqZjOFd",
+            "snippet": {
+                "publishedAt": "2024-05-21T23:53:57.586719Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Dialogues at Google/IO 2024",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/N_l9038Fy8A/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/N_l9038Fy8A/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/N_l9038Fy8A/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/N_l9038Fy8A/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/N_l9038Fy8A/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Dialogues at Google/IO 2024",
+                    "description": ""
+                }
+            },
+            "contentDetails": {
+                "itemCount": 5
+            }
+        },
+        {
+            "kind": "youtube#playlist",
+            "etag": "s37lgdS-tlzmPZdqLvlWzsJXb-E",
+            "id": "PLOU2XLYxmsIJZaqcQHCNrDtoaEgvZORMk",
+            "snippet": {
+                "publishedAt": "2024-05-02T17:01:46.736531Z",
+                "channelId": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+                "title": "Google I/O 2024 Recaps",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/WsEQjeZoEng/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/WsEQjeZoEng/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/WsEQjeZoEng/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/WsEQjeZoEng/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/WsEQjeZoEng/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Google for Developers",
+                "localized": {
+                    "title": "Google I/O 2024 Recaps",
+                    "description": ""
+                }
+            },
+            "contentDetails": {
+                "itemCount": 20
+            }
+        }
+    ]
 }

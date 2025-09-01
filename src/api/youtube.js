@@ -43,7 +43,7 @@ export default class Youtube {
 
     async #related(channelId) {
         return this.apiClient
-            .activities({
+            .playlists({
                 part: "snippet",
                 channelId: channelId,
                 maxResults: "25",

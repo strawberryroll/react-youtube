@@ -20,7 +20,7 @@ export default class YoutubeClient {
         return this.httpClient.get("channels", { params });
     }
 
-    async activities(params) {
-        return this.httpClient.get("activities", { params });
+    async playlists(params) {
+        return this.httpClient.get("playlists", { params });
     }
 }

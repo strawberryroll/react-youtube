@@ -5,6 +5,7 @@ import { useNavigate } from "react-router-dom";
 export default function VideoCard({ video }) {
     const { title, publishedAt, thumbnails, channelTitle } = video.snippet;
     const navigate = useNavigate();
+    console.log(video);
 
     return (
         <li

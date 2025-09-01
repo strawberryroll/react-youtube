@@ -13,7 +13,7 @@ export default class FakeYoutubeClient {
         return axios.get("/videos/channel.json");
     }
 
-    async activities() {
+    async playlists() {
         return axios.get("/videos/related.json");
     }
 }

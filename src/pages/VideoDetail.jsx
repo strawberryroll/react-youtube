@@ -2,7 +2,7 @@ import React from "react";
 import { useLocation } from "react-router-dom";
 import VideoCard from "../components/VideoCard";
 import ChannelInfo from "../components/ChannelInfo";
-import RelatedVideos from "../components/RelatedVideos";
+import RelatedPlaylists from "../components/RelatedVideos";
 
 export default function VideoDetail() {
     // let { videoId } = useParams();
@@ -29,7 +29,7 @@ export default function VideoDetail() {
                 </div>
             </article>
             <section>
-                <RelatedVideos id={video.id} />
+                <RelatedPlaylists id={channelId} />
             </section>
         </section>
     );

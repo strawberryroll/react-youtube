@@ -3,7 +3,7 @@ import { useYoutubeApi } from "../context/YoutubeApiContext";
 import { useQuery } from "@tanstack/react-query";
 import VideoCard from "./VideoCard";
 
-export default function RelatedVideos({ id }) {
+export default function RelatedPlaylists({ id }) {
     const { youtube } = useYoutubeApi();
     const {
         isLoading,
