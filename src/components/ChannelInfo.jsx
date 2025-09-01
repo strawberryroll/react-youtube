@@ -9,7 +9,7 @@ export default function ChannelInfo({ id, name }) {
         queryFn: async () => {
             return youtube.channelImageURL(id);
         },
-        staleTime: 1000 * 60,
+        staleTime: 1000 * 60 * 5,
     });
 
     return (
